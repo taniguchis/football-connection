@@ -1,0 +1,4 @@
+# Preserve the existing static site publish root. Generate SEO metadata during deployment.
+[build]
+  command = "python3 scripts/generate_seo.py"
+  publish = "."
